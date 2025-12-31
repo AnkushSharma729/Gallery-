@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="top-bar">
+  <div class="header-left">
+    <h2>GALLERY</h2>
+    <span>Library · 4,627 items</span>
+  </div>
+</header>
+
+
+    <!-- GALLERY -->
+  <div class="gallery">
+    <div class="img-box"><img src="https://picsum.photos/400?1"></div>
+    <div class="img-box"><img src="https://picsum.photos/400?2"></div>
+    <div class="img-box"><img src="https://picsum.photos/400?3"></div>
+    <div class="img-box"><img src="https://picsum.photos/400?4"></div>
+    <div class="img-box"><img src="https://picsum.photos/400?5"></div>
+    <div class="img-box"><img src="https://picsum.photos/400?6"></div>
+  </div>
+
+  <!-- BOTTOM NAV -->
+  <nav class="bottom-nav">
+    <button class="nav-btn active" onclick="switchTab(this)">All</button>
+    <button class="nav-btn" onclick="switchTab(this)">Months</button>
+    <button class="nav-btn" onclick="switchTab(this)">Weeks</button>
+    <button class="nav-btn" onclick="openHidden()">Hidden</button>
+  </nav>
+
+  <!-- LOCK SCREEN -->
+  <div class="lock-screen hidden" id="lockScreen">
+    <div class="lock-box">
+      <h3>Hidden Photos</h3>
+      <p>Enter Passcode</p>
+
+      <input
+        type="password"
+        id="pinInput"
+        maxlength="4"
+        inputmode="numeric"
+        placeholder="••••"
+      />
+
+      <button type="button" onclick="handlePasscode()">Continue</button>
+      <p class="error hidden" id="lockError">Wrong Passcode</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
